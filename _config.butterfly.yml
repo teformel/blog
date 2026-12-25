@@ -8,6 +8,10 @@ social:
 
 favicon: /img/favicon.ico
 
+# 标题已在正文中手动编号，目录不再重复添加序号
+toc:
+  number: false
+
 aside:
   card_author:
     button:
