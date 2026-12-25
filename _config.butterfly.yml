@@ -8,6 +8,15 @@ social:
 
 favicon: /img/favicon.ico
 
+aside:
+  card_author:
+    button:
+      icon: fab fa-github
+      text: GitHub
+      link: https://github.com/teformel
+  card_announcement:
+    content: 记录 NixOS、开发工具与计算机学习。
+
 # 不使用第三方访问统计，避免额外请求与加载失败
 busuanzi:
   enable: false
