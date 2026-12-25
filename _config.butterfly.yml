@@ -6,6 +6,12 @@ social:
   fab fa-github: https://github.com/teformel || Github || '#24292e'
   fas fa-envelope: mailto:maorila@qq.com || Email || '#4a7dbe'
 
+favicon: /img/favicon.ico
+
+# 不使用第三方访问统计，避免额外请求与加载失败
+busuanzi:
+  enable: false
+
 # Site avatar settings
 avatar:
   img: https://github.com/teformel.png
