@@ -1,12 +1,10 @@
 # Butterfly Theme Custom Override Configuration
 # https://butterfly.js.org/
 
-# Social media links
+# 公开站点不配置社交账号、邮箱或外部个人头像，避免关联真实身份。
 social:
-  fab fa-github: https://github.com/teformel || Github || '#24292e'
-  fas fa-envelope: mailto:maorila@qq.com || Email || '#4a7dbe'
 
-# Site avatar settings
+# 使用站点内的中性头像
 avatar:
-  img: https://github.com/teformel.png
+  img: /img/avatar.svg
   effect: true

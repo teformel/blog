@@ -5,15 +5,16 @@
 # Site
 title: maorila的小窝
 subtitle: ''
-description: ''
-keywords:
+description: maorila 的技术博客，记录 NixOS、开发工具与计算机学习。
+keywords: NixOS,Linux,计算机,开发,Agent
 author: maorila
 language: zh-CN
-timezone: ''
+timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://blog.maorila.workers.dev/
+url: https://blog.maorila.cc.cd
+root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:

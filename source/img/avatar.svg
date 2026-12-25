@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="maorila avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#25344a"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="url(#bg)"/>
+  <circle cx="128" cy="128" r="92" fill="none" stroke="#7dd3fc" stroke-opacity=".28" stroke-width="3"/>
+  <text x="128" y="174" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="128" font-weight="700" fill="#e0f2fe">m</text>
+</svg>
