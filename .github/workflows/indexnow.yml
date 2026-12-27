@@ -1,0 +1,22 @@
+name: Submit Sitemap to IndexNow
+
+on:
+  schedule:
+    - cron: 0 3 1 * *
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submit-sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit sitemap URLs to IndexNow
+        uses: jakob-bagterp/index-now-submit-sitemap-urls-action@v1
+        with:
+          host: blog.maorila.cc.cd
+          api_key: ${{ secrets.INDEX_NOW_API_KEY }}
+          api_key_location: https://blog.maorila.cc.cd/${{ secrets.INDEX_NOW_API_KEY }}.txt
+          endpoint: indexnow
+          sitemap_locations: https://blog.maorila.cc.cd/sitemap.xml
